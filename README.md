@@ -8,7 +8,7 @@ Welcome to my profile! Currently i'm working at [Barikoi Technologies Limited](h
 [![Facebook Badge](https://img.shields.io/badge/-Facebook-0088cc?style=flat-square&logo=Facebook&logoColor=white)](https://facebook.com/rafiqul.abprs)
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=rafi138.rafi138)
 
-![Rafi's github stats](https://github-readme-stats-fast.vercel.app/api?username=rafi138&show_icons=true)
+![Rafi's github stats](https://github-readme-stats-fast.vercel.app/api?username=rafi138&show_icons=true&include_all_commits=true&count_private=true)
 
 
 
