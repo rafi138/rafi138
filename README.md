@@ -1,5 +1,5 @@
 # Hi 👋
-Welcome to my profile! Currently i'm working at [Barikoi Technologies Limited](https://barikoi.com/) as a Software Engineer(Backend). Thanks for visiting and I'd love to connect!
+Welcome to my profile! Currently i'm working at [Barikoi Technologies Limited](https://barikoi.com/) as a Lead Software Engineer - Data Management and Location Services. Thanks for visiting and I'd love to connect!
 <!--Website -->
 [![Instagram Badge](https://img.shields.io/badge/-Instagram-e4405f?style=flat-square&logo=Instagram&logoColor=white)](https://twitter.com/rafiqul_abprs)
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/torafi)
